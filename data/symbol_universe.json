@@ -1,0 +1,107 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-02-12",
+  "markets": {
+    "egx": {
+      "name": "Egyptian Exchange",
+      "timezone": "Africa/Cairo",
+      "trading_days": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+      "hours": "10:00-14:15",
+      "currency": "EGP",
+      "data_source": "yahoo",
+      "suffix": ".CA",
+      "symbols": [
+        {"ticker": "COMI.CA", "name": "Commercial International Bank", "sector": "Banking"},
+        {"ticker": "HRHO.CA", "name": "Hermes Holding", "sector": "Financial Services"},
+        {"ticker": "SWDY.CA", "name": "Elsewedy Electric", "sector": "Industrials"},
+        {"ticker": "TMGH.CA", "name": "Talaat Moustafa Group", "sector": "Real Estate"},
+        {"ticker": "EFIH.CA", "name": "EFG Hermes", "sector": "Financial Services"},
+        {"ticker": "EAST.CA", "name": "Eastern Company", "sector": "Consumer"},
+        {"ticker": "ORAS.CA", "name": "Orascom Construction", "sector": "Construction"},
+        {"ticker": "ETEL.CA", "name": "Telecom Egypt", "sector": "Telecom"},
+        {"ticker": "PHDC.CA", "name": "Palm Hills Development", "sector": "Real Estate"},
+        {"ticker": "MNHD.CA", "name": "Madinet Nasr Housing", "sector": "Real Estate"},
+        {"ticker": "ABUK.CA", "name": "Abu Qir Fertilizers", "sector": "Materials"},
+        {"ticker": "CLHO.CA", "name": "Cleopatra Hospital", "sector": "Healthcare"},
+        {"ticker": "EKHO.CA", "name": "El Khair Holding", "sector": "Consumer"},
+        {"ticker": "AMOC.CA", "name": "Alexandria Mineral Oils", "sector": "Energy"},
+        {"ticker": "ESRS.CA", "name": "Ezz Steel", "sector": "Materials"},
+        {"ticker": "OCDI.CA", "name": "Orascom Development", "sector": "Real Estate"},
+        {"ticker": "JUFO.CA", "name": "Juhayna Food", "sector": "Consumer"},
+        {"ticker": "ACGC.CA", "name": "Arabian Cement", "sector": "Materials"},
+        {"ticker": "ISPH.CA", "name": "Ibnsina Pharma", "sector": "Healthcare"},
+        {"ticker": "HELI.CA", "name": "Heliopolis Housing", "sector": "Real Estate"},
+        {"ticker": "ORWE.CA", "name": "Oriental Weavers", "sector": "Consumer"},
+        {"ticker": "CIEB.CA", "name": "CIB Egypt", "sector": "Banking"},
+        {"ticker": "AUTO.CA", "name": "GB Auto", "sector": "Consumer"},
+        {"ticker": "EGAL.CA", "name": "Edita Food", "sector": "Consumer"},
+        {"ticker": "MFPC.CA", "name": "Misr Fertilizers", "sector": "Materials"},
+        {"ticker": "FWRY.CA", "name": "Fawry", "sector": "Technology"},
+        {"ticker": "SKPC.CA", "name": "Sidi Kerir Petrochemicals", "sector": "Materials"},
+        {"ticker": "PHAR.CA", "name": "Pharos Holding", "sector": "Financial Services"},
+        {"ticker": "SAIB.CA", "name": "Societe Arabe Banking", "sector": "Banking"},
+        {"ticker": "CCAP.CA", "name": "Citadel Capital", "sector": "Financial Services"}
+      ]
+    },
+    "us": {
+      "name": "US Equities",
+      "timezone": "America/New_York",
+      "trading_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "hours": "09:30-16:00",
+      "currency": "USD",
+      "data_source": "yahoo",
+      "suffix": "",
+      "symbols": [
+        {"ticker": "SPY", "name": "S&P 500 ETF", "sector": "ETF"},
+        {"ticker": "QQQ", "name": "Nasdaq 100 ETF", "sector": "ETF"},
+        {"ticker": "AAPL", "name": "Apple", "sector": "Technology"},
+        {"ticker": "MSFT", "name": "Microsoft", "sector": "Technology"},
+        {"ticker": "AMZN", "name": "Amazon", "sector": "Consumer"},
+        {"ticker": "GOOGL", "name": "Alphabet", "sector": "Technology"},
+        {"ticker": "META", "name": "Meta Platforms", "sector": "Technology"},
+        {"ticker": "NVDA", "name": "NVIDIA", "sector": "Technology"},
+        {"ticker": "TSLA", "name": "Tesla", "sector": "Consumer"},
+        {"ticker": "JPM", "name": "JPMorgan Chase", "sector": "Banking"},
+        {"ticker": "V", "name": "Visa", "sector": "Financial Services"},
+        {"ticker": "UNH", "name": "UnitedHealth", "sector": "Healthcare"},
+        {"ticker": "JNJ", "name": "Johnson & Johnson", "sector": "Healthcare"},
+        {"ticker": "WMT", "name": "Walmart", "sector": "Consumer"},
+        {"ticker": "PG", "name": "Procter & Gamble", "sector": "Consumer"},
+        {"ticker": "MA", "name": "Mastercard", "sector": "Financial Services"},
+        {"ticker": "HD", "name": "Home Depot", "sector": "Consumer"},
+        {"ticker": "DIS", "name": "Disney", "sector": "Consumer"},
+        {"ticker": "BAC", "name": "Bank of America", "sector": "Banking"},
+        {"ticker": "XOM", "name": "Exxon Mobil", "sector": "Energy"}
+      ]
+    },
+    "crypto": {
+      "name": "Cryptocurrency",
+      "timezone": "UTC",
+      "trading_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "hours": "24/7",
+      "currency": "USD",
+      "data_source": "yahoo",
+      "suffix": "",
+      "symbols": [
+        {"ticker": "BTC-USD", "name": "Bitcoin", "sector": "Crypto"},
+        {"ticker": "ETH-USD", "name": "Ethereum", "sector": "Crypto"},
+        {"ticker": "SOL-USD", "name": "Solana", "sector": "Crypto"},
+        {"ticker": "BNB-USD", "name": "Binance Coin", "sector": "Crypto"},
+        {"ticker": "UNI-USD", "name": "Uniswap", "sector": "DeFi"}
+      ]
+    },
+    "commodities": {
+      "name": "Commodities",
+      "timezone": "America/New_York",
+      "trading_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "hours": "varies",
+      "currency": "USD",
+      "data_source": "yahoo",
+      "suffix": "",
+      "symbols": [
+        {"ticker": "GC=F", "name": "Gold Futures", "sector": "Precious Metals"},
+        {"ticker": "XAUUSD=X", "name": "Gold Spot USD", "sector": "Precious Metals"}
+      ]
+    }
+  }
+}

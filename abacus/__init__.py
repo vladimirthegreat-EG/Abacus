@@ -1,0 +1,3 @@
+"""Abacus Engine - Algorithmic Trading Data Pipeline"""
+
+__version__ = "0.1.0"
